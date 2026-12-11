@@ -1,2 +1,5 @@
+1.0.1 2026-12-11
+  - Fixed *_events.tsv onset/duration columns.
+
 1.0.0 2026-12-11
   - Initial BIDS-EEG BrainVision conversion of 53 raw 257-channel EGI recordings (14.95 h, 26 participants) from Harvard Dataverse doi:10.7910/DVN/7RNARB v1.0.
