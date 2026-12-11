@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cool and Hot Stroop Inhibitory Control Development — Adolescents Raw 256-Channel EEG",
-  "description": "Raw continuous 256-channel high-density EEG recorded from 26 typically developing adolescents aged 13-15 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The dataset supports study of the development of cool and hot inhibitory control from late childhood to young adulthood. Recordings were converted from EGI NetStation format to BIDS-EEG BrainVision format with decoded event triggers.",
-  "methods_description": "EEG was recorded at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz), with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged the emotional expression of faces while ignoring congruent or incongruent emotion words. Recordings were converted to BrainVision format with MNE-Python and triggers were decoded into events files.",
+  "description": "Raw continuous 256-channel high-density EEG recorded from 26 typically developing adolescents aged 13-15 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The dataset is part of a three-cohort developmental study of inhibitory control from late childhood to young adulthood. Recordings were converted from EGI NetStation format to BIDS-compliant BrainVision format with decoded event markers.",
+  "methods_description": "EEG was recorded at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, using a Cz vertex reference and impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged the emotional expression of faces shown with congruent or incongruent emotion words. Raw EGI recordings were converted to BrainVision format using MNE-Python, with digital triggers decoded into events files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,6 +21,9 @@
       "term": "EEG"
     },
     {
+      "term": "high-density EEG"
+    },
+    {
       "term": "Stroop task"
     },
     {
@@ -30,13 +33,10 @@
       "term": "adolescents"
     },
     {
-      "term": "event-related potentials"
-    },
-    {
       "term": "cognitive development"
     },
     {
-      "term": "high-density EEG"
+      "term": "event-related potentials"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "950d8eaa49ff5d586424c253931570013cd56980c736bc2abf0a239a3e3fbe16"
+  "source_hash": "12601762008816591f07f6fd7a5c265c39a31de37b057c721410df9ef26d1bca"
 }
