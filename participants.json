@@ -1,0 +1,26 @@
+{
+  "species": {
+    "Description": "Binomial species name of participant"
+  },
+  "age_group": {
+    "Description": "Developmental cohort group per upstream Harvard Dataverse deposit",
+    "Levels": {
+      "child": "Children aged 9-12 years (doi:10.7910/DVN/VKSJIM)",
+      "adolescent": "Adolescents aged 13-15 years (doi:10.7910/DVN/7RNARB)",
+      "adult": "Young adults aged 18-21 years (doi:10.7910/DVN/QU4WSD)"
+    }
+  },
+  "handedness": {
+    "Description": "Participant handedness (all included participants were right-handed per Salvia et al., 2026)",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  },
+  "sex": {
+    "Description": "Participant biological sex (not released per-individual in upstream EEG deposit)"
+  },
+  "age": {
+    "Description": "Participant exact age in years (not released per-individual in upstream EEG deposit)",
+    "Units": "years"
+  }
+}

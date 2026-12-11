@@ -1,0 +1,20 @@
+{
+  "TaskName": "hotstroop",
+  "TaskDescription": "Hot emotional face-word Stroop inhibitory control task (report facial emotion expression while ignoring congruent or incongruent emotion words).",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50.0,
+  "EEGReference": "Cz (E257)",
+  "EEGPlacementScheme": "EGI 256-channel HydroCel Geodesic Sensor Net (E1-E256 + vertex reference E257)",
+  "EEGChannelCount": 257,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "Manufacturer": "Electrical Geodesics Inc. (EGI)",
+  "ManufacturersModelName": "Net Amps 300 1.0.1",
+  "CapManufacturer": "Electrical Geodesics Inc. (EGI)",
+  "CapManufacturersModelName": "256-channel HydroCel Geodesic Sensor Net",
+  "InstitutionName": "Universite Paris Cite (LaPsyDE)",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 1044.936
+}

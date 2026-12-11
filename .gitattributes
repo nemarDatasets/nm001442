@@ -1,0 +1,4 @@
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=(largerthan=95kb)
+*.json annex.largefiles=(largerthan=95kb)
+*.tsv annex.largefiles=(largerthan=95kb)

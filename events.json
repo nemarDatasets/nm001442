@@ -1,0 +1,56 @@
+{
+  "trial_type": {
+    "Description": "Decoded EGI NetStation digital event marker label",
+    "LongName": "Event category"
+  },
+  "value": {
+    "Description": "Raw 4-character EGI NetStation digital event channel code (e.g. CoCV, CoIV, HoCV, HoIV, stm+, resp)",
+    "LongName": "Event marker value",
+    "Levels": {
+      "CELL": "cell_header_marker",
+      "CoCF": "cool_congruent_incorrect",
+      "CoCV": "cool_congruent_correct",
+      "CoIF": "cool_incongruent_incorrect",
+      "CoIV": "cool_incongruent_correct",
+      "HoCF": "hot_congruent_incorrect",
+      "HoCV": "hot_congruent_correct",
+      "HoIF": "hot_incongruent_incorrect",
+      "HoIV": "hot_incongruent_correct",
+      "SESS": "session_marker",
+      "TRSP": "trial_spec_marker",
+      "bgin": "block_begin",
+      "fcv+": "feedback_or_cue_onset",
+      "fix+": "fixation_onset",
+      "resp": "participant_response",
+      "stm+": "stimulus_onset"
+    }
+  },
+  "congruency": {
+    "Description": "Stroop stimulus congruency condition",
+    "Levels": {
+      "congruent": "Matching ink/word or face/word",
+      "incongruent": "Mismatching ink/word or face/word"
+    }
+  },
+  "response_accuracy": {
+    "Description": "Trial behavioral accuracy encoded in NetStation event code",
+    "Levels": {
+      "correct": "Valid correct response",
+      "incorrect": "Error or invalid response"
+    }
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "sample": {
+    "LongName": "Event sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality: the sample index in the recording file the events.tsv accompanies, the first sample being 0."
+  }
+}
