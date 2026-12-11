@@ -1,3 +1,6 @@
+1.0.2 2026-12-11
+  - Unannexed all *.tsv/*.json/*.vhdr/*.vmrk metadata files to regular Git and added .gitattributes.
+
 1.0.1 2026-12-11
   - Fixed *_events.tsv onset/duration columns.
 
