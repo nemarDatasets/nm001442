@@ -1,3 +1,6 @@
+1.0.3 2026-12-11
+  - Unannexed all *.tsv/*.json/*.vhdr/*.vmrk metadata pointer files to regular Git.
+
 1.0.2 2026-12-11
   - Unannexed all *.tsv/*.json/*.vhdr/*.vmrk metadata files to regular Git and added .gitattributes.
 
