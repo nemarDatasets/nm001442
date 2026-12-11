@@ -1,17 +1,17 @@
 {
-  "Name": "Cool and Hot Stroop Inhibitory Control Development — Adolescents Raw 256-Channel EEG",
+  "Name": "Cool and Hot Stroop Inhibitory Control Development \u2014 Adolescents Raw 256-Channel EEG",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Salvia, Emilie",
     "Vidal, Julie",
     "Aite, Anais",
     "Goubrievsky, Alexandra",
     "Cassotti, Mathieu",
-    "Houdé, Olivier",
-    "Borst, Grégoire",
+    "Houd\u00e9, Olivier",
+    "Borst, Gr\u00e9goire",
     "Poirel, Nicolas"
   ],
   "EthicsApprovals": [
