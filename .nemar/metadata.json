@@ -1,20 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cool and Hot Stroop Inhibitory Control Development — Adolescents Raw 256-Channel EEG",
-  "description": "Raw continuous 257-channel high-density EEG (EGI HydroCel 256-channel net, 1000 Hz) from 26 typically developing adolescents aged 13-15 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data support investigation of the development of cool and hot inhibitory control. Recordings were converted from EGI NetStation format to BIDS BrainVision format, with trigger channels decoded into event files.",
+  "title": "Adolescents EEG Data",
+  "description": "Cool and Hot Stroop inhibitory control study — raw continuous 257-channel high-density EEG (256-channel EGI HydroCel net plus vertex reference Cz at 1000 Hz) from 26 typically developing adolescents aged 13-15 years performing cool (color-word) and hot (emotional face-word) Stroop tasks, converted from EGI NetStation .raw to BrainVision format with decoded event markers.",
   "methods_description": "EEG was recorded continuously at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz) with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged the emotional expression of faces while ignoring congruent or incongruent emotion words. Recordings were converted to BrainVision format with MNE-Python and digital triggers were decoded into events.tsv files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
-    "Salvia, Emilie": {},
-    "Vidal, Julie": {},
-    "Aite, Anais": {},
-    "Goubrievsky, Alexandra": {},
-    "Cassotti, Mathieu": {},
-    "Houdé, Olivier": {},
-    "Borst, Grégoire": {},
-    "Poirel, Nicolas": {}
+    "Salvia, Emilie": {}
   },
   "keywords": [
     {

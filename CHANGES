@@ -1,3 +1,8 @@
+1.0.4 2026-12-14
+  - Set dataset_description.json Name and catalog title to the pinned Harvard Dataverse v1.0 record title "Adolescents EEG Data" while keeping the Cool and Hot Stroop 256-channel adolescent EEG scope prominent in README.md and metadata.
+  - Aligned Authors to the pinned Dataverse v1.0 record creator (Salvia, Emilie) and restored exact Unicode spelling in the EthicsApprovals quotation.
+  - Unannexed derivatives/neuralreport/report.html to regular Git and synchronized its title.
+
 1.0.3 2026-12-11
   - Unannexed all *.tsv/*.json/*.vhdr/*.vmrk metadata pointer files to regular Git.
 

@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Cool and Hot Stroop Inhibitory Control Development — Adolescents Raw 256-Channel EEG`.
+Automated signal quality and feasibility summary for `Adolescents EEG Data`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

@@ -1,21 +1,14 @@
 {
-  "Name": "Cool and Hot Stroop Inhibitory Control Development \u2014 Adolescents Raw 256-Channel EEG",
+  "Name": "Adolescents EEG Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "Authors": [
-    "Salvia, Emilie",
-    "Vidal, Julie",
-    "Aite, Anais",
-    "Goubrievsky, Alexandra",
-    "Cassotti, Mathieu",
-    "Houd\u00e9, Olivier",
-    "Borst, Gr\u00e9goire",
-    "Poirel, Nicolas"
+    "Salvia, Emilie"
   ],
   "EthicsApprovals": [
-    "The study received approval from the Ethics Committee of the Paris Cite University (IRB#2018-64) and complied with the Declaration of Helsinki. Prior to testing, written informed consent was obtained from adult participants and, for children and adolescent participants, from their parents or legal guardians."
+    "The study received approval from the Ethics Committee of the Paris Cité University (IRB#2018–64) and complied with the Declaration of Helsinki. Prior to testing, written informed consent was obtained from adult participants and, for children and adolescent participants, from their parents or legal guardians."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.ijpsycho.2026.113500"
