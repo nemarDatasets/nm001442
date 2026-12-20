@@ -1,3 +1,6 @@
+1.0.6	2026-12-20
+  - Correct README.md File Layout to list root LICENSE and events.json, list derivatives/neuralreport/ files, and remove non-existent *_scans.tsv reference.
+
 1.0.5	2026-12-20
   - Set dataset_description.json Name and README.md H1 to "Adolescents EEG Data (Salvia 2026)" following the upstream Dataverse v1.0 title while meeting the >=25 character requirement, write official NEMAR CC0-1.0 LICENSE file, add File Layout section to README.md, and normalize CHANGES headers.
 
