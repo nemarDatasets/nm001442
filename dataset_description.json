@@ -1,9 +1,9 @@
 {
-  "Name": "Adolescents EEG Data: Cool and Hot Stroop Study (256-Channel)",
+  "Name": "Adolescents EEG Data (Salvia 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "Authors": [
     "Salvia, Emilie"
   ],
