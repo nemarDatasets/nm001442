@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Adolescents EEG Data: Cool and Hot Stroop Study (256-Channel)",
-  "description": "High-density 256-channel EEG recordings from 26 typically developing adolescents aged 13-15 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data are the adolescent cohort of a three-cohort developmental study of cool and hot inhibitory control, from late childhood to young adulthood. Recordings were converted from EGI NetStation format to BIDS-EEG BrainVision format with event annotations.",
-  "methods_description": "Continuous EEG was recorded at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, referenced to the vertex (Cz), with impedances below 100 kOhm. In the cool Stroop task participants reported the ink color of congruent or incongruent color words. In the hot Stroop task they judged facial emotion while ignoring congruent or incongruent emotion words. Raw EGI files were converted to BrainVision with MNE-Python, and digital triggers were decoded into events files.",
+  "description": "High-density 256-channel EEG (EGI HydroCel, 1000 Hz) recorded from 26 typically developing adolescents aged 13-15 years performing cool (color-word) and hot (emotional face-word) Stroop tasks. The data were collected to study the development of cool and hot inhibitory control, and they form the adolescent cohort of a three-cohort developmental ERP study. Recordings were converted from EGI NetStation format to BIDS-EEG BrainVision format with decoded event triggers.",
+  "methods_description": "Continuous EEG was recorded at 1000 Hz with a 256-channel EGI HydroCel Geodesic Sensor Net and Net Amps 300 amplifier, using a vertex (Cz) reference and impedances below 100 kOhm. Participants completed a cool Stroop task (naming the ink color of congruent or incongruent color words) and a hot Stroop task (judging the emotion of faces with congruent or incongruent emotion words). Raw EGI files were converted to BrainVision with MNE-Python, and the digital triggers were decoded into events files.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -82,5 +82,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ba274adbc308fae3910f3227a7a15815e5b193f0fa204351c61c7b898bb06765"
+  "source_hash": "f8e4003787c5ca2a42562a1f727f2b6b45801e2cfeb720693b1f5b1f984ce18b"
 }
