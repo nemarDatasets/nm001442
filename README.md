@@ -22,3 +22,9 @@
 ## Derivatives
 
 - `derivatives/neuralreport/`: Automated quality-control summary (`report.html` self-contained inline SVG, `summary.json`, `dataset_description.json`, `README.md`; 0 external image assets).
+
+## File Layout
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README.md`: BIDS root metadata.
+- `sub-*/eeg/`: 53 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) recordings across 26 subjects (1000 Hz, 257 channels) with `*_eeg.json`, `*_channels.tsv`, `*_events.tsv`, and `*_scans.tsv`.
+- `derivatives/`: Quality reports and derived summaries.
