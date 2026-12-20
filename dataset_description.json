@@ -1,5 +1,5 @@
 {
-  "Name": "Adolescents EEG Data",
+  "Name": "Adolescents EEG Data: Cool and Hot Stroop Study (256-Channel)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

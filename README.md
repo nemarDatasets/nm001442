@@ -1,4 +1,4 @@
-# Adolescents EEG Data
+# Adolescents EEG Data: Cool and Hot Stroop Study (256-Channel)
 
 **Conversion Scope (Cool and Hot Stroop Study — Adolescent 256-Channel EEG Subset):** Raw continuous 257-channel high-density scalp electroencephalography (`EEG`, 256-channel EGI HydroCel Geodesic Sensor Net `E1-E256` plus vertex reference `E257/Cz` at `1000 Hz`) from **26 typically developing adolescents aged 13-15 years (mean 13.92 +/- 0.63 years, 17 female, 9 male)** (`53` continuous recordings across `task-coolstroop` and `task-hotstroop`, totaling **`14.948398` header-measured hours**), converted from EGI NetStation Simple Binary (`*.raw`) to IEEE float32 BIDS-EEG BrainVision (`*.vhdr`, `*.vmrk`, `*.eeg`, `DatasetType = "raw"`) from Harvard Dataverse deposit `"Adolescents EEG Data"` (`doi:10.7910/DVN/7RNARB`, version `1.0`, `CC0-1.0`; Salvia et al., 2026, *International Journal of Psychophysiology*, `doi:10.1016/j.ijpsycho.2026.113500`).
 
