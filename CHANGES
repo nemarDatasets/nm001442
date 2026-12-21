@@ -1,3 +1,6 @@
+1.0.7	2026-12-21
+  - Remove non-existent *_electrodes.tsv and *_coordsystem.json from README.md File Layout so every listed path matches disk.
+
 1.0.6	2026-12-20
   - Correct README.md File Layout to list root LICENSE and events.json, list derivatives/neuralreport/ files, remove non-existent *_scans.tsv reference, and note why participants.tsv age/sex are n/a and 7 IDs in sub-201..sub-233 are absent upstream.
 

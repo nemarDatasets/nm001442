@@ -27,5 +27,5 @@
 ## File Layout
 
 - `dataset_description.json`, `participants.tsv`, `participants.json`, `events.json`, `CHANGES`, `README.md`, `LICENSE`: BIDS root metadata, root event-column definitions, and official CC0-1.0 license text.
-- `sub-*/eeg/`: 53 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) recordings across 26 subjects (1000 Hz, 257 channels) with `*_eeg.json`, `*_channels.tsv`, `*_events.tsv`, and electrode coordinates (`*_electrodes.tsv`, `*_coordsystem.json`).
+- `sub-*/eeg/`: 53 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) recordings across 26 subjects (1000 Hz, 257 channels) with `*_eeg.json`, `*_channels.tsv`, and `*_events.tsv`.
 - `derivatives/neuralreport/`: Quality-control report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
