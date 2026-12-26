@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant identifier; the number matches the upstream participant number"
+  },
   "species": {
     "Description": "Binomial species name of participant"
   },

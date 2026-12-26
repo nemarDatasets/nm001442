@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+  - Add a README Source section and a separate Ethics section, describe participant_id in participants.json, and state that 7 IDs are absent from the upstream deposit.
+
 1.0.7	2026-12-21
   - Remove non-existent *_electrodes.tsv and *_coordsystem.json from README.md File Layout so every listed path matches disk.
 
